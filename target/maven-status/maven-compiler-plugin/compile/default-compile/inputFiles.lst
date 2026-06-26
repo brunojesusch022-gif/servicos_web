@@ -1,0 +1,13 @@
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\ApiAlunosApplication.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\controller\AlunoController.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\controller\TurmaController.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\dto\AlunoDTO.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\exception\AlunoNaoEncontradoException.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\exception\GlobalExceptionHandler.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\exception\TurmaNaoEncontradaException.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\model\Aluno.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\model\Turma.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\repository\AlunoRepository.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\repository\TurmaRepository.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\service\AlunoService.java
+C:\Users\Pichau\Downloads\api_alunos\api_alunos\src\main\java\api_alunos\service\TurmaService.java
