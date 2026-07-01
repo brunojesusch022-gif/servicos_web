@@ -55,6 +55,14 @@ src/main/java/api_alunos
 
 ---
 
+##📌 Observações
+API segue padrão REST
+Arquitetura em camadas (Controller / Service / Repository)
+Relacionamento: Aluno → Turma (ManyToOne)
+DTO para criação de alunos
+Tratamento de erros com JSON estruturado
+
+
 ## 📥 Exemplo de uso
 
 ### ➕ Criar turma
@@ -100,12 +108,6 @@ POST /api/alunos
   "status": 404,
   "erro": "Turma não encontrada: 99"
 }
-```
 
-##📌 Observações
-API segue padrão REST
-Arquitetura em camadas (Controller / Service / Repository)
-Relacionamento: Aluno → Turma (ManyToOne)
-DTO para criação de alunos
-Tratamento de erros com JSON estruturado
+
 
